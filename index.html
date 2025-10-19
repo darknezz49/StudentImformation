@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>坦克大战 - Tank Battle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>🚗 坦克大战</h1>
+            <div class="game-info">
+                <div class="score">得分: <span id="score">0</span></div>
+                <div class="lives">生命: <span id="lives">3</span></div>
+                <div class="level">关卡: <span id="level">1</span></div>
+            </div>
+        </div>
+        
+        <div class="game-area">
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+            <div class="game-overlay" id="gameOverlay">
+                <div class="start-screen" id="startScreen">
+                    <h2>坦克大战</h2>
+                    <p>使用 WASD 或 方向键 移动坦克</p>
+                    <p>使用 空格键 发射子弹</p>
+                    <button id="startBtn" class="game-btn">开始游戏</button>
+                </div>
+                
+                <div class="game-over-screen" id="gameOverScreen" style="display: none;">
+                    <h2>游戏结束</h2>
+                    <p>最终得分: <span id="finalScore">0</span></p>
+                    <button id="restartBtn" class="game-btn">重新开始</button>
+                </div>
+                
+                <div class="pause-screen" id="pauseScreen" style="display: none;">
+                    <h2>游戏暂停</h2>
+                    <p>按 P 键继续游戏</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <div class="control-group">
+                <h3>游戏控制</h3>
+                <div class="control-item">
+                    <span class="key">WASD</span>
+                    <span class="action">移动坦克</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">方向键</span>
+                    <span class="action">移动坦克</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">空格</span>
+                    <span class="action">发射子弹</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">P</span>
+                    <span class="action">暂停游戏</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
